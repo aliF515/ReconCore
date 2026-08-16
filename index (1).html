@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; script-src 'self';">
+<title>SentryPoint — Threat Intelligence & Exposure Monitoring</title>
+<meta name="description" content="Scan URLs, IPs, domains, and file hashes for threats. Check if your email was exposed in a data breach. Built for analysts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span>SENTRYPOINT</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="scanner.html">Scanner</a>
+      <a href="breach-check.html">Breach Check</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="login.html">Log in</a>
+      <a href="pricing.html" class="nav-cta">Go Pro</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">● v5.0 — now with domain &amp; hash scanning</span>
+      <h1>Know what you're <span>connecting to</span> before it costs you.</h1>
+      <p class="lead">SentryPoint checks URLs, IPs, domains, and file hashes against live threat-reputation data, and tells you if your email has surfaced in a known data breach — in one console.</p>
+      <div class="hero-actions">
+        <a href="scanner.html" class="btn btn-primary">Run a scan →</a>
+        <a href="pricing.html" class="btn btn-ghost">See plans</a>
+      </div>
+    </div>
+    <div class="console">
+      <div class="console-bar">
+        <span class="console-dot c1"></span><span class="console-dot c2"></span><span class="console-dot c3"></span>
+        <span class="console-title">sentrypoint — zsh</span>
+      </div>
+      <div class="console-body" id="heroConsole" aria-hidden="true"></div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Toolkit</span>
+      <h2>Two tools. One console.</h2>
+      <p>Built around the two questions analysts actually ask: is this indicator dangerous, and has this account already been exposed.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon">IP</div>
+        <h3>Indicator scanning</h3>
+        <p>URLs, IP addresses, domains, and file hashes checked against reputation feeds, with verdicts, registrar data, and first/last-seen timestamps.</p>
+      </div>
+      <div class="card">
+        <div class="icon">@</div>
+        <h3>Breach exposure check</h3>
+        <p>Search an email against known breach corpora to see which incidents it appeared in and what data categories were exposed.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⌘</div>
+        <h3>Built for workflow</h3>
+        <p>Fast keyboard-first console, exportable results, and a Pro API for teams who want scanning inside their own tooling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why it's careful</span>
+      <h2>What SentryPoint won't do</h2>
+      <p>Some "OSINT" tools cross the line into stalking and credential theft. We don't build those features — not free, not paid.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>No password lookups</h3>
+        <p>We'll tell you a breach happened and what kind of data leaked. We will never show, store, or retrieve anyone's actual passwords.</p>
+      </div>
+      <div class="card">
+        <h3>No personal profiling</h3>
+        <p>We surface public technical data (WHOIS, reputation, hosting) — not a dossier on a domain owner's identity or social accounts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="text-align:center;">
+    <h2 style="font-family:var(--font-mono); font-size:clamp(24px,3vw,32px); margin-bottom:14px;">Free to start. Upgrade when you need scale.</h2>
+    <p style="color:var(--muted); max-width:480px; margin:0 auto 28px;">5 scans a day, free, forever. Pro unlocks unlimited scanning, full breach history, and API access.</p>
+    <a href="pricing.html" class="btn btn-primary">View pricing →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 SentryPoint. For defensive security research only.</p>
+    <div class="footer-links">
+      <a href="scanner.html">Scanner</a>
+      <a href="breach-check.html">Breach Check</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
